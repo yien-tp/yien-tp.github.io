@@ -1,9 +1,8 @@
 ---
-title: Today I Learned
-date: 2024-10-27
+title: The Swap Space for Yien's Brain
+date: 2026-04-27
 ---
 
-A Hugo theme focused on simplicity and readability. Ideal for both traditional blog posts and shorter notes that makes
-it easy to record and share knowledge that doesn’t need a full blog post. Perfect for quick tips, insights, and
-discoveries.
+A persistent volume for my stateless mind.
+大腦無狀態，筆記持久化。
 {.lead}
