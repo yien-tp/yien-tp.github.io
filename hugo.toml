@@ -1,12 +1,12 @@
-baseURL = 'https://example.com/'
+baseURL = 'https://yien-tp.github.io/'
 languageCode = 'en-us'
-title = "John Doe's website"
-copyright = 'John Doe' # Used in the footer copyright mention.
+title = "The Swap Space for Yien's Brain"
+copyright = 'Yien.L' # Used in the footer copyright mention.
 
 [params]
   [params.author]
-    name  = "John Doe"
-    email = "yienliu0023@gmail.com"
+    name  = "Yien.L"
+    email = "yien0021@gmail.com"
 enableRobotsTXT = true # IMPORTANT: set to true if you want to use the theme's genAI/LLM web crawler blocking feature.
 
 [module]
