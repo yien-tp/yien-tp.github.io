@@ -8,6 +8,9 @@ copyright = 'Yien.L' # Used in the footer copyright mention.
     name  = "Yien.L"
     email = "yien0021@gmail.com"
 enableRobotsTXT = true # IMPORTANT: set to true if you want to use the theme's genAI/LLM web crawler blocking feature.
+  [params.robotstxt]
+    blockCC = true
+    blockAI = true
 
 [module]
   [[module.imports]]
