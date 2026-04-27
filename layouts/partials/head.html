@@ -39,3 +39,6 @@
   {{ partial "head/math" . }}
 {{- end }}
 {{ partial "head/jsonld" . }}
+{{- with resources.Get "css/custom.css" }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" />
+{{- end }}
