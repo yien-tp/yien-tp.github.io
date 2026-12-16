@@ -1,9 +1,13 @@
 /* ── Fonts ── */
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500;700&display=swap');
 
-/* body {
-  font-family: 'Google Sans Code', 'LatoLatinWeb', monospace;
-} */
+/* Google Sans Code for inline code and code blocks only; body text keeps the theme font. */
+code,
+kbd,
+samp,
+pre {
+  font-family: 'Google Sans Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
 
 /* ── Dark mode toggle button ── */
 #theme-toggle {
