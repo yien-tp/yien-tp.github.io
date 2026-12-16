@@ -1,4 +1,7 @@
-<h{{ add .Level 1 }} id="{{ .Anchor | safeURL }}" class="scroll-mt-8 group">
+{{- /* Shift Markdown heading levels down by one (the page title is the h1), but never past h6. */ -}}
+{{- $level := add .Level 1 -}}
+{{- if gt $level 6 }}{{ $level = 6 }}{{ end -}}
+<h{{ $level }} id="{{ .Anchor | safeURL }}" class="scroll-mt-8 group">
   {{ .Text | safeHTML }}
   {{ with partial "svg/Link.html" (dict) }}
     <a href="#{{ $.Anchor | safeURL }}"
@@ -7,4 +10,4 @@
         {{ . | safeHTML }}
     </a>
   {{ end }}
-</h{{ add .Level 1 }}>
+</h{{ $level }}>
