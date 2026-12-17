@@ -2,5 +2,5 @@
 title: Search
 layout: search
 summary: search
-placeholder: Search posts and notes
+placeholder: Search posts and TIL
 ---
