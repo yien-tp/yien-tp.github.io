@@ -1,0 +1,7 @@
+/* Google Sans Code for inline code and code blocks only; body text keeps the theme font. */
+code,
+kbd,
+samp,
+pre {
+  font-family: 'Google Sans Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
