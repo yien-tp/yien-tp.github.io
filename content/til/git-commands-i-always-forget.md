@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /notes/git-commands-i-always-forget/
 title: "Git Commands I Always Forget"
 date: 2026-04-25
 draft: false

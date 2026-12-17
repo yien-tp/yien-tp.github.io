@@ -12,7 +12,7 @@ enableRobotsTXT = true # Must be top-level (not under [params]); layouts/robots.
   author = 'Yien.L'  # PaperMod expects a string. Do not add an email here.
   description = 'A persistent volume for my stateless mind. 大腦無狀態，筆記持久化。'
   defaultTheme = 'auto' # Follows the visitor's OS; PaperMod shows its own light/dark toggle.
-  mainSections = ['posts', 'notes']
+  mainSections = ['posts', 'til']
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
@@ -46,8 +46,8 @@ enableRobotsTXT = true # Must be top-level (not under [params]); layouts/robots.
     pageRef = '/posts'
     weight = 10
   [[menus.main]]
-    name = 'Notes'
-    pageRef = '/notes'
+    name = 'TIL'
+    pageRef = '/til'
     weight = 20
   [[menus.main]]
     name = 'Archives'
