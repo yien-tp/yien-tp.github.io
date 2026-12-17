@@ -1,43 +1,70 @@
 baseURL = 'https://yien-tp.github.io/'
 languageCode = 'en-us'
 title = "The Swap Space for Yien's Brain"
-copyright = 'Yien.L' # Used in the footer copyright mention.
-enableRobotsTXT = true # Must be top-level (not under [params]) for Hugo to build robots.txt; the theme uses it to block AI/CC crawlers.
+copyright = '© Yien.L'
+enableRobotsTXT = true # Must be top-level (not under [params]); layouts/robots.txt blocks AI/CC crawlers.
+
+[pagination]
+  pagerSize = 10
 
 [params]
-  [params.author]
-    name  = "Yien.L"
+  env = 'production' # Enables PaperMod's SEO/OG/meta tags.
+  author = 'Yien.L'  # PaperMod expects a string. Do not add an email here.
+  description = 'A persistent volume for my stateless mind. 大腦無狀態，筆記持久化。'
+  defaultTheme = 'auto' # Follows the visitor's OS; PaperMod shows its own light/dark toggle.
+  mainSections = ['posts', 'notes']
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "The Swap Space for Yien's Brain"
+    Content = "A persistent volume for my stateless mind.\\\n大腦無狀態，筆記持久化。"
+
   [params.robotstxt]
     blockCC = true
     blockAI = true
 
+  [params.fuseOpts]
+    keys = ['title', 'permalink', 'summary', 'content']
+
 [module]
+  [module.hugoVersion]
+    min = '0.158.0' # PaperMod's minimum.
   [[module.imports]]
-    path = "github.com/michenriksen/hugo-theme-til"
+    path = 'github.com/adityatelange/hugo-PaperMod'
 
 [outputs]
-  home = ['html']
-  section = ['html', 'rss', 'json']
-  page = ['html']
+  home = ['html', 'rss', 'json'] # json powers the Search page.
 
 [menus]
+  [[menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 10
   [[menus.main]]
     name = 'Notes'
     pageRef = '/notes'
     weight = 20
   [[menus.main]]
-    name = 'Posts'
-    pageRef = '/posts'
+    name = 'Archives'
+    pageRef = '/archives'
     weight = 30
   [[menus.main]]
-    name = 'Graph'
-    pageRef = '/graph'
+    name = 'Tags'
+    pageRef = '/tags'
     weight = 40
+  [[menus.main]]
+    name = 'Search'
+    pageRef = '/search'
+    weight = 50
 
 [markup]
   [markup.highlight]
-    noClasses = false
-    style = 'tokyonight-night'
+    noClasses = false # PaperMod ships its own Chroma CSS.
 
   [markup.goldmark]
     [markup.goldmark.parser]
